@@ -1,0 +1,12 @@
+Checklist:
+
+ - Install Python
+ - Create virtual environment: python -m venv venv
+ - Fix activation issue using: Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+ - Activate virtual environment: .venv\Scripts\activ ate
+ - Install Django inside venv: pip install Django
+ - Create Django project: django-admin startproject projectname
+ - Run server: python manage.py runserver
+ - Create GitHub account
+ - Create new repository
+ - Upload Django project folder to GitHub
